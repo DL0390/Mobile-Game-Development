@@ -471,6 +471,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WheelScript
   speed: 2000
+  accelerationRate: 500
+  coastingRate: 200
 --- !u!1 &813443596
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,6 +669,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WheelScript
   speed: 2000
+  accelerationRate: 500
+  coastingRate: 200
 --- !u!1 &842092439
 GameObject:
   m_ObjectHideFlags: 0

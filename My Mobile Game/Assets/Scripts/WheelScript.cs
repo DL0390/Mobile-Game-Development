@@ -8,6 +8,7 @@ public class WheelScript : MonoBehaviour
     public float speed = 0f;
 
     public float accelerationRate = 5f;
+    public float coastingRate = 200f;
     private float currentSpeed = 0f;
 
     InputAction accelerateAction;
@@ -30,6 +31,10 @@ public class WheelScript : MonoBehaviour
         if (hForce > 0)
         {
             currentSpeed += accelerationRate * Time.deltaTime;
+        }
+        else
+        {
+            currentSpeed -= coastingRate * Time.deltaTime;
         }
 
         currentSpeed = Mathf.Clamp(currentSpeed, 0f, speed);
