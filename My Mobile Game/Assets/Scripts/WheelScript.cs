@@ -6,6 +6,10 @@ public class WheelScript : MonoBehaviour
     private WheelJoint2D wheel;
     private JointMotor2D motor;
     public float speed = 0f;
+
+    public float accelerationRate = 5f;
+    private float currentSpeed = 0f;
+
     InputAction accelerateAction;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,9 +26,21 @@ public class WheelScript : MonoBehaviour
     void Update()
     {
         float hForce = accelerateAction.ReadValue<float>();
-        motor.motorSpeed = speed * hForce;
 
+        if (hForce > 0)
+        {
+            currentSpeed += accelerationRate * Time.deltaTime;
+        }
+
+        currentSpeed = Mathf.Clamp(currentSpeed, 0f, speed);
+        
+        motor.motorSpeed = currentSpeed;
         wheel.motor = motor;
+
+        //float hForce = accelerateAction.ReadValue<float>();
+        //motor.motorSpeed = speed * hForce;
+
+        //wheel.motor = motor;
     }
 
     void OnDisable()
