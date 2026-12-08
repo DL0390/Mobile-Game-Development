@@ -471,7 +471,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WheelScript
   speed: 2500
-  accelerationRate: 500
+  accelerationRate: 750
   coastingRate: 200
   brakeRate: 1500
 --- !u!1 &813443596
@@ -670,7 +670,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WheelScript
   speed: 2500
-  accelerationRate: 500
+  accelerationRate: 750
   coastingRate: 200
   brakeRate: 1500
 --- !u!1 &842092439
@@ -685,7 +685,7 @@ GameObject:
   - component: {fileID: 842092440}
   - component: {fileID: 842092442}
   - component: {fileID: 842092443}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Square
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -760,7 +760,7 @@ Transform:
   m_GameObject: {fileID: 842092439}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 38.38, y: -0.44, z: 0}
+  m_LocalPosition: {x: 41.19, y: -2.34, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1282,7 +1282,7 @@ GameObject:
   - component: {fileID: 1667214686}
   - component: {fileID: 1667214685}
   - component: {fileID: 1667214688}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Closed Sprite Shape
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1684,6 +1684,7 @@ GameObject:
   - component: {fileID: 1896653935}
   - component: {fileID: 1896653936}
   - component: {fileID: 1896653937}
+  - component: {fileID: 1896653938}
   m_Layer: 0
   m_Name: PlayerBike
   m_TagString: Untagged
@@ -1749,6 +1750,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3fd07fd3b75967a47a4232a6bb3dc69e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BikeController
+  frontWheel: {fileID: 813443599}
+  backWheel: {fileID: 384194878}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  isGrounded: 0
+  rotationStrength: 5
+--- !u!114 &1896653938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1896653934}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52397323cf9367247932dbf11f0f35a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TiltSensorTest
 --- !u!1 &1917467752
 GameObject:
   m_ObjectHideFlags: 0
