@@ -1756,7 +1756,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   isGrounded: 0
-  rotationStrength: 5
+  rotationStrength: 6
 --- !u!114 &1896653938
 MonoBehaviour:
   m_ObjectHideFlags: 0

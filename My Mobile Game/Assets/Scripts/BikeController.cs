@@ -34,7 +34,7 @@ public class BikeController : MonoBehaviour
         bool frontwheelGrounded = frontWheel.IsTouchingLayers(groundLayer);
         bool rearwheelGrounded = backWheel.IsTouchingLayers(groundLayer);
 
-        isGrounded = frontwheelGrounded || rearwheelGrounded;
+        isGrounded = frontwheelGrounded && rearwheelGrounded;
 
         //Debug.Log(isGrounded ? "Grounded" : "Airborne");
     }
